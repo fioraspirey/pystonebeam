@@ -100,9 +100,27 @@ void text_length() {
     (void)n;
 }
 
+void greatest_divisor() {
+    int a = 48, b = 18;
+    while (b != 0) {
+        int t = a % b;
+        a = b;
+        b = t;
+    }
+    (void)a;
+}
+
+void digit_count() {
+    int n = 1234567;
+    int digits = 0;
+    while (n > 0) { digits += 1; n /= 10; }
+    (void)digits;
+}
+
 extern "C" int quiet_hollow();
-extern "C" void frost_vale();
-extern "C" void calm_canyon();
+extern "C" void eager_delta();
+extern "C" void calm_beacon();
+extern "C" void amber_hollow();
 
 int main() {
     half_value();
@@ -117,7 +135,10 @@ int main() {
     fibonacci_sum();
     sum_odds();
     text_length();
-    frost_vale();
-    calm_canyon();
+    greatest_divisor();
+    digit_count();
+    eager_delta();
+    calm_beacon();
+    amber_hollow();
     return quiet_hollow();
 }
