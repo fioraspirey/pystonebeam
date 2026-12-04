@@ -30,16 +30,36 @@ void alternate_sum() {
     (void)acc;
 }
 
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
+void shift_right() {
+    unsigned int n = 256u;
+    unsigned int shifted = n >> 3;
+    (void)shifted;
+}
+
 extern "C" int quiet_hollow();
-extern "C" void prime_summit();
-extern "C" void serene_marble();
+extern "C" void radiant_summit();
+extern "C" void misty_hollow();
 
 int main() {
     half_value();
     min_of_two();
     divisor_count();
     alternate_sum();
-    prime_summit();
-    serene_marble();
+    least_multiple();
+    shift_right();
+    radiant_summit();
+    misty_hollow();
     return quiet_hollow();
 }
