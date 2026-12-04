@@ -86,11 +86,23 @@ void fibonacci_sum() {
     (void)acc;
 }
 
+void sum_odds() {
+    int acc = 0;
+    for (int i = 1; i <= 10; ++i) {
+        if (i % 2 != 0) acc += i;
+    }
+    (void)acc;
+}
+
+void text_length() {
+    std::string text = "cascade";
+    std::size_t n = text.size();
+    (void)n;
+}
+
 extern "C" int quiet_hollow();
-extern "C" void placid_crescent();
-extern "C" void radiant_beacon();
-extern "C" void eager_orbit();
-extern "C" void prime_prism();
+extern "C" void frost_vale();
+extern "C" void calm_canyon();
 
 int main() {
     half_value();
@@ -103,9 +115,9 @@ int main() {
     pick_max();
     count_multiples();
     fibonacci_sum();
-    placid_crescent();
-    radiant_beacon();
-    eager_orbit();
-    prime_prism();
+    sum_odds();
+    text_length();
+    frost_vale();
+    calm_canyon();
     return quiet_hollow();
 }
