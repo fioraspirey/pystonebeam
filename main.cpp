@@ -48,9 +48,27 @@ void shift_right() {
     (void)shifted;
 }
 
+void count_bits() {
+    unsigned int n = 0b10110101u;
+    int bits = 0;
+    while (n != 0) {
+        bits += static_cast<int>(n & 1u);
+        n >>= 1;
+    }
+    (void)bits;
+}
+
+void pick_max() {
+    int a = 17, b = 42, c = 8;
+    int m = a;
+    if (b > m) m = b;
+    if (c > m) m = c;
+    (void)m;
+}
+
 extern "C" int quiet_hollow();
-extern "C" void radiant_summit();
-extern "C" void misty_hollow();
+extern "C" void vivid_canyon();
+extern "C" void lunar_haven();
 
 int main() {
     half_value();
@@ -59,7 +77,9 @@ int main() {
     alternate_sum();
     least_multiple();
     shift_right();
-    radiant_summit();
-    misty_hollow();
+    count_bits();
+    pick_max();
+    vivid_canyon();
+    lunar_haven();
     return quiet_hollow();
 }
