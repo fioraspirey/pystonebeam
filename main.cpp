@@ -66,9 +66,31 @@ void pick_max() {
     (void)m;
 }
 
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
+void fibonacci_sum() {
+    int f0 = 0, f1 = 1;
+    int acc = 0;
+    for (int i = 0; i < 10; ++i) {
+        acc += f0;
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)acc;
+}
+
 extern "C" int quiet_hollow();
-extern "C" void vivid_canyon();
-extern "C" void lunar_haven();
+extern "C" void placid_crescent();
+extern "C" void radiant_beacon();
+extern "C" void eager_orbit();
+extern "C" void prime_prism();
 
 int main() {
     half_value();
@@ -79,7 +101,11 @@ int main() {
     shift_right();
     count_bits();
     pick_max();
-    vivid_canyon();
-    lunar_haven();
+    count_multiples();
+    fibonacci_sum();
+    placid_crescent();
+    radiant_beacon();
+    eager_orbit();
+    prime_prism();
     return quiet_hollow();
 }
